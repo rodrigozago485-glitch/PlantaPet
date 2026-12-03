@@ -148,7 +148,7 @@ Crie um arquivo chamado `.env` dentro da pasta `server`.
 Adicione:
 
 ```env
-GROQ_API_KEY=SUA_CHAVE_DA_GROQ
+GROQ_API_KEY=********************
 ```
 
 Substitua `SUA_CHAVE_DA_GROQ` pela sua chave pessoal da Groq.
